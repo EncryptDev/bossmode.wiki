@@ -1,5 +1,9 @@
-Welcome to the BossMode Wiki! 
-Here you can check under [Getting Started](https://github.com/EncryptDev/bossmode/wiki/Getting-Started) how to Install it.
-Under [Create a Boss](google.de) can you learn how to create a boss.
-Under [Permissions and Commands](google.de) you can check the commands and Permissions.
-And finally under [Configuration](google.de) you can see how to edit the config.
+## Welcome to the BossMode Wiki!
+The Wiki has following Points:
+
+### - [1. Setup](https://github.com/EncryptDev/bossmode/wiki/Setup)
+### - [2. Create a Boss](https://github.com/EncryptDev/bossmode/wiki/Create-a-Boss)
+### - [3. API](https://github.com/EncryptDev/bossmode/wiki/API)
+### - [4. Configuration](https://github.com/EncryptDev/bossmode/wiki/Configuration)
+
+Any Questions? Ask on the [Discord](https://discord.gg/uxBSaFD)!
